@@ -1,7 +1,7 @@
 {
   "id": "AS45-F0AEDBC969E25869FA5D",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Автор процедур для ИИ-исполнителей",
   "agent": "avto-ai-procedure-author",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "91db14a7b0069c56e80cf833ee66f0f91591cbf8b906feba2dff3d5491c4cb7d"
+  "licensee": "public",
+  "terms_sha256": "1dbf931fec0ef9b0936cf973b7e88b58b2aee5c5ee5c59113d24b37c88431f72",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

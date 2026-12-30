@@ -1,7 +1,7 @@
 ---
 name: avto-ai-procedure-author
 description: "Напиши инструкцию, по которой агент воспроизводимо решает задачу и проверяет результат."
-license: "AutoStudio.io | AS45-F0AEDBC969E25869FA5D | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-F0AEDBC969E25869FA5D | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Автор процедур для ИИ-исполнителей
 Напиши инструкцию, по которой агент воспроизводимо решает задачу и проверяет результат.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-F0AEDBC969E25869FA5D | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-F0AEDBC969E25869FA5D · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
